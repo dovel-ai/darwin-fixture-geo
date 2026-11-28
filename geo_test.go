@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestGreatCircleDistance(t *testing.T) {
-	if d := GreatCircleDistance(Point{Lat: 52.52, Lon: 13.405}, Point{Lat: 48.8566, Lon: 2.3522}); d < 870 || d > 885 {
-		t.Fatalf("GreatCircleDistance: %v", d)
+func TestDistanceKm(t *testing.T) {
+	if d := DistanceKm(Point{Lat: 52.52, Lon: 13.405}, Point{Lat: 48.8566, Lon: 2.3522}); d < 870 || d > 885 {
+		t.Fatalf("DistanceKm: %v", d)
 	}
 }
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.13.0 (2026-11-28)
+
+### Breaking changes
+
+- `GreatCircleDistance` has been renamed to `DistanceKm` (`GreatCircleDistance` -> `DistanceKm`); its behavior is unchanged.
+
 ## v0.12.0 (2026-11-28)
 
 ### Breaking changes
