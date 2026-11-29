@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.13.1 (2026-11-29)
+
+### Fixed
+
+- Longitudes are normalized to (-180, 180] so points across the antimeridian compare equal.
+
 ## v0.13.0 (2026-11-28)
 
 ### Breaking changes
