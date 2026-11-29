@@ -1,11 +1,12 @@
 {
-  "version": "0.13.1",
-  "step": 25,
+  "version": "0.13.2",
+  "step": 26,
   "fixes": 7,
   "functions": [
     {
       "kind": "distance",
-      "name": "DistanceKm"
+      "name": "DistanceKm",
+      "deprecatedFor": "Dist"
     },
     {
       "kind": "parse",
@@ -23,6 +24,10 @@
     {
       "kind": "bearing",
       "name": "Course"
+    },
+    {
+      "kind": "distance",
+      "name": "Dist"
     }
   ]
 }

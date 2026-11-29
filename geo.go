@@ -3,6 +3,8 @@
 package geo
 
 // DistanceKm returns the great-circle distance between a and b in kilometres.
+//
+// Deprecated: use Dist.
 func DistanceKm(a, b Point) float64 { return haversine(a, b) }
 
 // Parse reads a point written as "lat,lon".
@@ -16,3 +18,6 @@ func Lerp(a, b Point, fraction float64) Point { return interpolate(a, b, fractio
 
 // Course returns the initial bearing from a to b in degrees.
 func Course(a, b Point) float64 { return initialBearing(a, b) }
+
+// Dist returns the great-circle distance between a and b in kilometres.
+func Dist(a, b Point) float64 { return haversine(a, b) }

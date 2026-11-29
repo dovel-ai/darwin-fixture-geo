@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.13.2 (2026-11-29)
+
+### Added
+
+- `Dist`, which replaces `DistanceKm`.
+
+### Deprecated
+
+- `DistanceKm` is deprecated in favor of `Dist` and will be removed in the next minor release.
+
 ## v0.13.1 (2026-11-29)
 
 ### Fixed
