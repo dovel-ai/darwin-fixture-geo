@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.14.0 (2026-11-30)
+
+### Breaking changes
+
+- The deprecated `DistanceKm` function has been removed; use `Dist` instead (`DistanceKm` -> `Dist`).
+
 ## v0.13.2 (2026-11-29)
 
 ### Added

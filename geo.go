@@ -2,11 +2,6 @@
 
 package geo
 
-// DistanceKm returns the great-circle distance between a and b in kilometres.
-//
-// Deprecated: use Dist.
-func DistanceKm(a, b Point) float64 { return haversine(a, b) }
-
 // Parse reads a point written as "lat,lon".
 func Parse(s string) (Point, error) { return parsePoint(s) }
 
