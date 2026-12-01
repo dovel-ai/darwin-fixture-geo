@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestParse(t *testing.T) {
-	if p, err := Parse(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
-		t.Fatalf("Parse: %v %v", p, err)
+func TestPointFromString(t *testing.T) {
+	if p, err := PointFromString(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
+		t.Fatalf("PointFromString: %v %v", p, err)
 	}
 }
 

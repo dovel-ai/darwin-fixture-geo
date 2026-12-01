@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "step": 27,
+  "version": "0.15.0",
+  "step": 28,
   "fixes": 7,
   "functions": [
     {
       "kind": "parse",
-      "name": "Parse"
+      "name": "PointFromString"
     },
     {
       "kind": "format",

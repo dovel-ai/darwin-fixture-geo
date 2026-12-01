@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.15.0 (2026-12-01)
+
+### Breaking changes
+
+- `Parse` has been renamed to `PointFromString` (`Parse` -> `PointFromString`); its behavior is unchanged.
+
 ## v0.14.0 (2026-11-30)
 
 ### Breaking changes
