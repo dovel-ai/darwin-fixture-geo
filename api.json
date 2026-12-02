@@ -1,7 +1,7 @@
 {
-  "version": "0.15.0",
-  "step": 28,
-  "fixes": 7,
+  "version": "0.15.1",
+  "step": 29,
+  "fixes": 8,
   "functions": [
     {
       "kind": "parse",
