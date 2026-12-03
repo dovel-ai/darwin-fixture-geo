@@ -1,11 +1,12 @@
 {
-  "version": "0.15.1",
-  "step": 29,
+  "version": "0.15.2",
+  "step": 30,
   "fixes": 8,
   "functions": [
     {
       "kind": "parse",
-      "name": "PointFromString"
+      "name": "PointFromString",
+      "deprecatedFor": "Decode"
     },
     {
       "kind": "format",
@@ -23,6 +24,10 @@
     {
       "kind": "distance",
       "name": "Dist"
+    },
+    {
+      "kind": "parse",
+      "name": "Decode"
     }
   ]
 }

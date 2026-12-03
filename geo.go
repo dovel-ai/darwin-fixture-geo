@@ -3,6 +3,8 @@
 package geo
 
 // PointFromString reads a point written as "lat,lon".
+//
+// Deprecated: use Decode.
 func PointFromString(s string) (Point, error) { return parsePoint(s) }
 
 // PointString formats p as "lat,lon" with five decimals.
@@ -16,3 +18,6 @@ func Course(a, b Point) float64 { return initialBearing(a, b) }
 
 // Dist returns the great-circle distance between a and b in kilometres.
 func Dist(a, b Point) float64 { return haversine(a, b) }
+
+// Decode reads a point written as "lat,lon".
+func Decode(s string) (Point, error) { return parsePoint(s) }
