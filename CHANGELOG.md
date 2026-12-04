@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.16.0 (2026-12-04)
+
+### Breaking changes
+
+- The deprecated `PointFromString` function has been removed; use `Decode` instead (`PointFromString` -> `Decode`).
+
 ## v0.15.2 (2026-12-03)
 
 ### Added

@@ -2,11 +2,6 @@
 
 package geo
 
-// PointFromString reads a point written as "lat,lon".
-//
-// Deprecated: use Decode.
-func PointFromString(s string) (Point, error) { return parsePoint(s) }
-
 // PointString formats p as "lat,lon" with five decimals.
 func PointString(p Point) string { return formatPoint(p) }
 

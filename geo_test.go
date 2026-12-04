@@ -4,12 +4,6 @@ package geo
 
 import "testing"
 
-func TestPointFromStringDeprecated(t *testing.T) {
-	if p, err := PointFromString(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
-		t.Fatalf("PointFromString: %v %v", p, err)
-	}
-}
-
 func TestPointString(t *testing.T) {
 	if s := PointString(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
 		t.Fatalf("PointString: %q", s)

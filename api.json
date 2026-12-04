@@ -1,13 +1,8 @@
 {
-  "version": "0.15.2",
-  "step": 30,
+  "version": "0.16.0",
+  "step": 31,
   "fixes": 8,
   "functions": [
-    {
-      "kind": "parse",
-      "name": "PointFromString",
-      "deprecatedFor": "Decode"
-    },
     {
       "kind": "format",
       "name": "PointString"
