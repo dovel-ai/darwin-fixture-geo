@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.17.0 (2026-12-05)
+
+### Breaking changes
+
+- `PointString` has been renamed to `Render` (`PointString` -> `Render`); its behavior is unchanged.
+
 ## v0.16.0 (2026-12-04)
 
 ### Breaking changes

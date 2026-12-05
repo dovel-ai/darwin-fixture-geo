@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestPointString(t *testing.T) {
-	if s := PointString(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
-		t.Fatalf("PointString: %q", s)
+func TestRender(t *testing.T) {
+	if s := Render(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
+		t.Fatalf("Render: %q", s)
 	}
 }
 
