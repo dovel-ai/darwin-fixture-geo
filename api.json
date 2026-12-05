@@ -1,7 +1,7 @@
 {
-  "version": "0.17.0",
-  "step": 32,
-  "fixes": 8,
+  "version": "0.17.1",
+  "step": 33,
+  "fixes": 9,
   "functions": [
     {
       "kind": "format",
