@@ -1,13 +1,8 @@
 {
-  "version": "0.17.2",
-  "step": 34,
+  "version": "0.18.0",
+  "step": 35,
   "fixes": 9,
   "functions": [
-    {
-      "kind": "format",
-      "name": "Render",
-      "deprecatedFor": "Encode"
-    },
     {
       "kind": "midpoint",
       "name": "Lerp",

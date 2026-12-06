@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.18.0 (2026-12-06)
+
+### Breaking changes
+
+- The deprecated `Render` function has been removed; use `Encode` instead (`Render` -> `Encode`).
+
 ## v0.17.2 (2026-12-06)
 
 ### Added
