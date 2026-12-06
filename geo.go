@@ -3,6 +3,8 @@
 package geo
 
 // Render formats p as "lat,lon" with five decimals.
+//
+// Deprecated: use Encode.
 func Render(p Point) string { return formatPoint(p) }
 
 // Lerp returns the point on the great circle from a to b at the given fraction (0.5: halfway).
@@ -16,3 +18,6 @@ func Dist(a, b Point) float64 { return haversine(a, b) }
 
 // Decode reads a point written as "lat,lon".
 func Decode(s string) (Point, error) { return parsePoint(s) }
+
+// Encode formats p as "lat,lon" with five decimals.
+func Encode(p Point) string { return formatPoint(p) }

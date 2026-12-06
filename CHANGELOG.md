@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.17.2 (2026-12-06)
+
+### Added
+
+- `Encode`, which replaces `Render`.
+
+### Deprecated
+
+- `Render` is deprecated in favor of `Encode` and will be removed in the next minor release.
+
 ## v0.17.1 (2026-12-05)
 
 ### Fixed

@@ -1,11 +1,12 @@
 {
-  "version": "0.17.1",
-  "step": 33,
+  "version": "0.17.2",
+  "step": 34,
   "fixes": 9,
   "functions": [
     {
       "kind": "format",
-      "name": "Render"
+      "name": "Render",
+      "deprecatedFor": "Encode"
     },
     {
       "kind": "midpoint",
@@ -23,6 +24,10 @@
     {
       "kind": "parse",
       "name": "Decode"
+    },
+    {
+      "kind": "format",
+      "name": "Encode"
     }
   ]
 }

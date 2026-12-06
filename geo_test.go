@@ -4,7 +4,7 @@ package geo
 
 import "testing"
 
-func TestRender(t *testing.T) {
+func TestRenderDeprecated(t *testing.T) {
 	if s := Render(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
 		t.Fatalf("Render: %q", s)
 	}
@@ -31,5 +31,11 @@ func TestDist(t *testing.T) {
 func TestDecode(t *testing.T) {
 	if p, err := Decode(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
 		t.Fatalf("Decode: %v %v", p, err)
+	}
+}
+
+func TestEncode(t *testing.T) {
+	if s := Encode(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
+		t.Fatalf("Encode: %q", s)
 	}
 }
