@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.19.0 (2026-12-07)
+
+### Breaking changes
+
+- `Lerp` has been renamed to `Blend` (`Lerp` -> `Blend`); its behavior is unchanged.
+
 ## v0.18.0 (2026-12-06)
 
 ### Breaking changes

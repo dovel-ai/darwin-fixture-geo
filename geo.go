@@ -2,8 +2,8 @@
 
 package geo
 
-// Lerp returns the point on the great circle from a to b at the given fraction (0.5: halfway).
-func Lerp(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }
+// Blend returns the point on the great circle from a to b at the given fraction (0.5: halfway).
+func Blend(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }
 
 // Course returns the initial bearing from a to b in degrees.
 func Course(a, b Point) float64 { return initialBearing(a, b) }

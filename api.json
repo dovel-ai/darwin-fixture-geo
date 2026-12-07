@@ -1,11 +1,11 @@
 {
-  "version": "0.18.0",
-  "step": 35,
+  "version": "0.19.0",
+  "step": 36,
   "fixes": 9,
   "functions": [
     {
       "kind": "midpoint",
-      "name": "Lerp",
+      "name": "Blend",
       "arity": 3
     },
     {
