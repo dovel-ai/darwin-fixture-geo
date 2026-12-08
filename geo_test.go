@@ -4,7 +4,7 @@ package geo
 
 import "testing"
 
-func TestBlend(t *testing.T) {
+func TestBlendDeprecated(t *testing.T) {
 	if m := Blend(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
 		t.Fatalf("Blend: %v", m)
 	}
@@ -31,5 +31,11 @@ func TestDecode(t *testing.T) {
 func TestEncode(t *testing.T) {
 	if s := Encode(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
 		t.Fatalf("Encode: %q", s)
+	}
+}
+
+func TestInterpolate(t *testing.T) {
+	if m := Interpolate(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
+		t.Fatalf("Interpolate: %v", m)
 	}
 }

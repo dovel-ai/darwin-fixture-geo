@@ -3,6 +3,8 @@
 package geo
 
 // Blend returns the point on the great circle from a to b at the given fraction (0.5: halfway).
+//
+// Deprecated: use Interpolate.
 func Blend(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }
 
 // Course returns the initial bearing from a to b in degrees.
@@ -16,3 +18,6 @@ func Decode(s string) (Point, error) { return parsePoint(s) }
 
 // Encode formats p as "lat,lon" with five decimals.
 func Encode(p Point) string { return formatPoint(p) }
+
+// Interpolate returns the point on the great circle from a to b at the given fraction (0.5: halfway).
+func Interpolate(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }

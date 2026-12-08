@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.19.2 (2026-12-08)
+
+### Added
+
+- `Interpolate`, which replaces `Blend`.
+
+### Deprecated
+
+- `Blend` is deprecated in favor of `Interpolate` and will be removed in the next minor release.
+
 ## v0.19.1 (2026-12-08)
 
 ### Fixed
