@@ -4,12 +4,6 @@ package geo
 
 import "testing"
 
-func TestBlendDeprecated(t *testing.T) {
-	if m := Blend(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
-		t.Fatalf("Blend: %v", m)
-	}
-}
-
 func TestCourse(t *testing.T) {
 	if b := Course(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
 		t.Fatalf("Course: %v", b)

@@ -1,14 +1,8 @@
 {
-  "version": "0.19.2",
-  "step": 38,
+  "version": "0.20.0",
+  "step": 39,
   "fixes": 10,
   "functions": [
-    {
-      "kind": "midpoint",
-      "name": "Blend",
-      "arity": 3,
-      "deprecatedFor": "Interpolate"
-    },
     {
       "kind": "bearing",
       "name": "Course"
