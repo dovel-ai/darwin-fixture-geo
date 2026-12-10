@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.21.0 (2026-12-10)
+
+### Breaking changes
+
+- `Course` has been renamed to `Azimuth` (`Course` -> `Azimuth`); its behavior is unchanged.
+
 ## v0.20.0 (2026-12-09)
 
 ### Breaking changes

@@ -1,11 +1,11 @@
 {
-  "version": "0.20.0",
-  "step": 39,
+  "version": "0.21.0",
+  "step": 40,
   "fixes": 10,
   "functions": [
     {
       "kind": "bearing",
-      "name": "Course"
+      "name": "Azimuth"
     },
     {
       "kind": "distance",

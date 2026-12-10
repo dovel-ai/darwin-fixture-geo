@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestCourse(t *testing.T) {
-	if b := Course(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
-		t.Fatalf("Course: %v", b)
+func TestAzimuth(t *testing.T) {
+	if b := Azimuth(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
+		t.Fatalf("Azimuth: %v", b)
 	}
 }
 
