@@ -1,7 +1,7 @@
 {
-  "version": "0.21.0",
-  "step": 40,
-  "fixes": 10,
+  "version": "0.21.1",
+  "step": 41,
+  "fixes": 11,
   "functions": [
     {
       "kind": "bearing",
