@@ -4,7 +4,7 @@ package geo
 
 import "testing"
 
-func TestAzimuth(t *testing.T) {
+func TestAzimuthDeprecated(t *testing.T) {
 	if b := Azimuth(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
 		t.Fatalf("Azimuth: %v", b)
 	}
@@ -31,5 +31,11 @@ func TestEncode(t *testing.T) {
 func TestInterpolate(t *testing.T) {
 	if m := Interpolate(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
 		t.Fatalf("Interpolate: %v", m)
+	}
+}
+
+func TestBearing(t *testing.T) {
+	if b := Bearing(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
+		t.Fatalf("Bearing: %v", b)
 	}
 }

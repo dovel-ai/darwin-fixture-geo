@@ -1,11 +1,12 @@
 {
-  "version": "0.21.1",
-  "step": 41,
+  "version": "0.21.2",
+  "step": 42,
   "fixes": 11,
   "functions": [
     {
       "kind": "bearing",
-      "name": "Azimuth"
+      "name": "Azimuth",
+      "deprecatedFor": "Bearing"
     },
     {
       "kind": "distance",
@@ -23,6 +24,10 @@
       "kind": "midpoint",
       "name": "Interpolate",
       "arity": 3
+    },
+    {
+      "kind": "bearing",
+      "name": "Bearing"
     }
   ]
 }

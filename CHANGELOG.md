@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.21.2 (2026-12-12)
+
+### Added
+
+- `Bearing`, which replaces `Azimuth`.
+
+### Deprecated
+
+- `Azimuth` is deprecated in favor of `Bearing` and will be removed in the next minor release.
+
 ## v0.21.1 (2026-12-11)
 
 ### Fixed

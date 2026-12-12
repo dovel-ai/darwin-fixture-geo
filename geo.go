@@ -3,6 +3,8 @@
 package geo
 
 // Azimuth returns the initial bearing from a to b in degrees.
+//
+// Deprecated: use Bearing.
 func Azimuth(a, b Point) float64 { return initialBearing(a, b) }
 
 // Dist returns the great-circle distance between a and b in kilometres.
@@ -16,3 +18,6 @@ func Encode(p Point) string { return formatPoint(p) }
 
 // Interpolate returns the point on the great circle from a to b at the given fraction (0.5: halfway).
 func Interpolate(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }
+
+// Bearing returns the initial bearing from a to b in degrees.
+func Bearing(a, b Point) float64 { return initialBearing(a, b) }
