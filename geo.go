@@ -2,11 +2,6 @@
 
 package geo
 
-// Azimuth returns the initial bearing from a to b in degrees.
-//
-// Deprecated: use Bearing.
-func Azimuth(a, b Point) float64 { return initialBearing(a, b) }
-
 // Dist returns the great-circle distance between a and b in kilometres.
 func Dist(a, b Point) float64 { return haversine(a, b) }
 

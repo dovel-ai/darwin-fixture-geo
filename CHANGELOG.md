@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.22.0 (2026-12-13)
+
+### Breaking changes
+
+- The deprecated `Azimuth` function has been removed; use `Bearing` instead (`Azimuth` -> `Bearing`).
+
 ## v0.21.2 (2026-12-12)
 
 ### Added

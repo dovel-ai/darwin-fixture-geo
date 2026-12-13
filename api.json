@@ -1,13 +1,8 @@
 {
-  "version": "0.21.2",
-  "step": 42,
+  "version": "0.22.0",
+  "step": 43,
   "fixes": 11,
   "functions": [
-    {
-      "kind": "bearing",
-      "name": "Azimuth",
-      "deprecatedFor": "Bearing"
-    },
     {
       "kind": "distance",
       "name": "Dist"
