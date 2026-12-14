@@ -1,11 +1,11 @@
 {
-  "version": "0.22.0",
-  "step": 43,
+  "version": "0.23.0",
+  "step": 44,
   "fixes": 11,
   "functions": [
     {
       "kind": "distance",
-      "name": "Dist"
+      "name": "Distance"
     },
     {
       "kind": "parse",

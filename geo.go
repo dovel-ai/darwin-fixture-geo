@@ -2,8 +2,8 @@
 
 package geo
 
-// Dist returns the great-circle distance between a and b in kilometres.
-func Dist(a, b Point) float64 { return haversine(a, b) }
+// Distance returns the great-circle distance between a and b in kilometres.
+func Distance(a, b Point) float64 { return haversine(a, b) }
 
 // Decode reads a point written as "lat,lon".
 func Decode(s string) (Point, error) { return parsePoint(s) }

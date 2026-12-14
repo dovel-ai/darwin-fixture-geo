@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.23.0 (2026-12-14)
+
+### Breaking changes
+
+- `Dist` has been renamed to `Distance` (`Dist` -> `Distance`); its behavior is unchanged.
+
 ## v0.22.0 (2026-12-13)
 
 ### Breaking changes
