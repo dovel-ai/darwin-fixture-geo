@@ -1,7 +1,7 @@
 {
-  "version": "0.23.0",
-  "step": 44,
-  "fixes": 11,
+  "version": "0.23.1",
+  "step": 45,
+  "fixes": 12,
   "functions": [
     {
       "kind": "distance",
