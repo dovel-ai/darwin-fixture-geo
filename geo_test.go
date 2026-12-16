@@ -4,12 +4,6 @@ package geo
 
 import "testing"
 
-func TestDistanceDeprecated(t *testing.T) {
-	if d := Distance(Point{Lat: 52.52, Lon: 13.405}, Point{Lat: 48.8566, Lon: 2.3522}); d < 870 || d > 885 {
-		t.Fatalf("Distance: %v", d)
-	}
-}
-
 func TestDecode(t *testing.T) {
 	if p, err := Decode(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
 		t.Fatalf("Decode: %v %v", p, err)

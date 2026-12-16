@@ -1,13 +1,8 @@
 {
-  "version": "0.23.2",
-  "step": 46,
+  "version": "0.24.0",
+  "step": 47,
   "fixes": 12,
   "functions": [
-    {
-      "kind": "distance",
-      "name": "Distance",
-      "deprecatedFor": "HaversineDistance"
-    },
     {
       "kind": "parse",
       "name": "Decode"

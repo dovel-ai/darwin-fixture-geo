@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.24.0 (2026-12-16)
+
+### Breaking changes
+
+- The deprecated `Distance` function has been removed; use `HaversineDistance` instead (`Distance` -> `HaversineDistance`).
+
 ## v0.23.2 (2026-12-16)
 
 ### Added
