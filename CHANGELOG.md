@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.23.2 (2026-12-16)
+
+### Added
+
+- `HaversineDistance`, which replaces `Distance`.
+
+### Deprecated
+
+- `Distance` is deprecated in favor of `HaversineDistance` and will be removed in the next minor release.
+
 ## v0.23.1 (2026-12-15)
 
 ### Fixed

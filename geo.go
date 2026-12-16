@@ -3,6 +3,8 @@
 package geo
 
 // Distance returns the great-circle distance between a and b in kilometres.
+//
+// Deprecated: use HaversineDistance.
 func Distance(a, b Point) float64 { return haversine(a, b) }
 
 // Decode reads a point written as "lat,lon".
@@ -16,3 +18,6 @@ func Interpolate(a, b Point, fraction float64) Point { return interpolate(a, b, 
 
 // Bearing returns the initial bearing from a to b in degrees.
 func Bearing(a, b Point) float64 { return initialBearing(a, b) }
+
+// HaversineDistance returns the great-circle distance between a and b in kilometres.
+func HaversineDistance(a, b Point) float64 { return haversine(a, b) }

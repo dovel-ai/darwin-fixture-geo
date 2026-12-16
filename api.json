@@ -1,11 +1,12 @@
 {
-  "version": "0.23.1",
-  "step": 45,
+  "version": "0.23.2",
+  "step": 46,
   "fixes": 12,
   "functions": [
     {
       "kind": "distance",
-      "name": "Distance"
+      "name": "Distance",
+      "deprecatedFor": "HaversineDistance"
     },
     {
       "kind": "parse",
@@ -23,6 +24,10 @@
     {
       "kind": "bearing",
       "name": "Bearing"
+    },
+    {
+      "kind": "distance",
+      "name": "HaversineDistance"
     }
   ]
 }
