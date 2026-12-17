@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestDecode(t *testing.T) {
-	if p, err := Decode(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
-		t.Fatalf("Decode: %v %v", p, err)
+func TestReadPoint(t *testing.T) {
+	if p, err := ReadPoint(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
+		t.Fatalf("ReadPoint: %v %v", p, err)
 	}
 }
 

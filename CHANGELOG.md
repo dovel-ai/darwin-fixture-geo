@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.25.0 (2026-12-17)
+
+### Breaking changes
+
+- `Decode` has been renamed to `ReadPoint` (`Decode` -> `ReadPoint`); its behavior is unchanged.
+
 ## v0.24.0 (2026-12-16)
 
 ### Breaking changes

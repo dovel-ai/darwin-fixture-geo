@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "step": 47,
+  "version": "0.25.0",
+  "step": 48,
   "fixes": 12,
   "functions": [
     {
       "kind": "parse",
-      "name": "Decode"
+      "name": "ReadPoint"
     },
     {
       "kind": "format",
