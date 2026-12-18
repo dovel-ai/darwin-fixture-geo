@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.26.0 (2026-12-18)
+
+### Breaking changes
+
+- The deprecated `ReadPoint` function has been removed; use `ParsePoint` instead (`ReadPoint` -> `ParsePoint`).
+
 ## v0.25.2 (2026-12-18)
 
 ### Added

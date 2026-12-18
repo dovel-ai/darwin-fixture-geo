@@ -1,13 +1,8 @@
 {
-  "version": "0.25.2",
-  "step": 50,
+  "version": "0.26.0",
+  "step": 51,
   "fixes": 13,
   "functions": [
-    {
-      "kind": "parse",
-      "name": "ReadPoint",
-      "deprecatedFor": "ParsePoint"
-    },
     {
       "kind": "format",
       "name": "Encode"

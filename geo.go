@@ -2,11 +2,6 @@
 
 package geo
 
-// ReadPoint reads a point written as "lat,lon".
-//
-// Deprecated: use ParsePoint.
-func ReadPoint(s string) (Point, error) { return parsePoint(s) }
-
 // Encode formats p as "lat,lon" with five decimals.
 func Encode(p Point) string { return formatPoint(p) }
 
