@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.25.2 (2026-12-18)
+
+### Added
+
+- `ParsePoint`, which replaces `ReadPoint`.
+
+### Deprecated
+
+- `ReadPoint` is deprecated in favor of `ParsePoint` and will be removed in the next minor release.
+
 ## v0.25.1 (2026-12-17)
 
 ### Fixed

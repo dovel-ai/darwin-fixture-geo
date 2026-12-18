@@ -1,11 +1,12 @@
 {
-  "version": "0.25.1",
-  "step": 49,
+  "version": "0.25.2",
+  "step": 50,
   "fixes": 13,
   "functions": [
     {
       "kind": "parse",
-      "name": "ReadPoint"
+      "name": "ReadPoint",
+      "deprecatedFor": "ParsePoint"
     },
     {
       "kind": "format",
@@ -23,6 +24,10 @@
     {
       "kind": "distance",
       "name": "HaversineDistance"
+    },
+    {
+      "kind": "parse",
+      "name": "ParsePoint"
     }
   ]
 }

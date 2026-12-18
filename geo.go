@@ -3,6 +3,8 @@
 package geo
 
 // ReadPoint reads a point written as "lat,lon".
+//
+// Deprecated: use ParsePoint.
 func ReadPoint(s string) (Point, error) { return parsePoint(s) }
 
 // Encode formats p as "lat,lon" with five decimals.
@@ -16,3 +18,6 @@ func Bearing(a, b Point) float64 { return initialBearing(a, b) }
 
 // HaversineDistance returns the great-circle distance between a and b in kilometres.
 func HaversineDistance(a, b Point) float64 { return haversine(a, b) }
+
+// ParsePoint reads a point written as "lat,lon".
+func ParsePoint(s string) (Point, error) { return parsePoint(s) }
