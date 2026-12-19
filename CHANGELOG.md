@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.27.0 (2026-12-19)
+
+### Breaking changes
+
+- `Encode` has been renamed to `FormatPoint` (`Encode` -> `FormatPoint`); its behavior is unchanged.
+
 ## v0.26.0 (2026-12-18)
 
 ### Breaking changes

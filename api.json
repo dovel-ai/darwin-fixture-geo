@@ -1,11 +1,11 @@
 {
-  "version": "0.26.0",
-  "step": 51,
+  "version": "0.27.0",
+  "step": 52,
   "fixes": 13,
   "functions": [
     {
       "kind": "format",
-      "name": "Encode"
+      "name": "FormatPoint"
     },
     {
       "kind": "midpoint",

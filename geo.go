@@ -2,8 +2,8 @@
 
 package geo
 
-// Encode formats p as "lat,lon" with five decimals.
-func Encode(p Point) string { return formatPoint(p) }
+// FormatPoint formats p as "lat,lon" with five decimals.
+func FormatPoint(p Point) string { return formatPoint(p) }
 
 // Interpolate returns the point on the great circle from a to b at the given fraction (0.5: halfway).
 func Interpolate(a, b Point, fraction float64) Point { return interpolate(a, b, fraction) }

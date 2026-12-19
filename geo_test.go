@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestEncode(t *testing.T) {
-	if s := Encode(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
-		t.Fatalf("Encode: %q", s)
+func TestFormatPoint(t *testing.T) {
+	if s := FormatPoint(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
+		t.Fatalf("FormatPoint: %q", s)
 	}
 }
 
