@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.27.1 (2026-12-19)
+
+### Fixed
+
+- Bearings are returned in [0, 360) instead of (-180, 180].
+
 ## v0.27.0 (2026-12-19)
 
 ### Breaking changes
