@@ -1,13 +1,8 @@
 {
-  "version": "0.27.2",
-  "step": 54,
+  "version": "0.28.0",
+  "step": 55,
   "fixes": 14,
   "functions": [
-    {
-      "kind": "format",
-      "name": "FormatPoint",
-      "deprecatedFor": "Format"
-    },
     {
       "kind": "midpoint",
       "name": "Interpolate",

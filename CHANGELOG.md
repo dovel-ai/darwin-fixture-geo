@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.28.0 (2026-12-20)
+
+### Breaking changes
+
+- The deprecated `FormatPoint` function has been removed; use `Format` instead (`FormatPoint` -> `Format`).
+
 ## v0.27.2 (2026-12-20)
 
 ### Added
