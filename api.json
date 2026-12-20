@@ -1,11 +1,12 @@
 {
-  "version": "0.27.1",
-  "step": 53,
+  "version": "0.27.2",
+  "step": 54,
   "fixes": 14,
   "functions": [
     {
       "kind": "format",
-      "name": "FormatPoint"
+      "name": "FormatPoint",
+      "deprecatedFor": "Format"
     },
     {
       "kind": "midpoint",
@@ -23,6 +24,10 @@
     {
       "kind": "parse",
       "name": "ParsePoint"
+    },
+    {
+      "kind": "format",
+      "name": "Format"
     }
   ]
 }

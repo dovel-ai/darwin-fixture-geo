@@ -4,7 +4,7 @@ package geo
 
 import "testing"
 
-func TestFormatPoint(t *testing.T) {
+func TestFormatPointDeprecated(t *testing.T) {
 	if s := FormatPoint(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
 		t.Fatalf("FormatPoint: %q", s)
 	}
@@ -31,5 +31,11 @@ func TestHaversineDistance(t *testing.T) {
 func TestParsePoint(t *testing.T) {
 	if p, err := ParsePoint(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
 		t.Fatalf("ParsePoint: %v %v", p, err)
+	}
+}
+
+func TestFormat(t *testing.T) {
+	if s := Format(Point{Lat: 1.5, Lon: -2.25}); s != "1.50000,-2.25000" {
+		t.Fatalf("Format: %q", s)
 	}
 }

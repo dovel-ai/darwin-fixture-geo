@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.27.2 (2026-12-20)
+
+### Added
+
+- `Format`, which replaces `FormatPoint`.
+
+### Deprecated
+
+- `FormatPoint` is deprecated in favor of `Format` and will be removed in the next minor release.
+
 ## v0.27.1 (2026-12-19)
 
 ### Fixed
