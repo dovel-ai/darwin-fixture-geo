@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.29.0 (2026-12-21)
+
+### Breaking changes
+
+- `Interpolate` has been renamed to `Slerp` (`Interpolate` -> `Slerp`); its behavior is unchanged.
+
 ## v0.28.0 (2026-12-20)
 
 ### Breaking changes
