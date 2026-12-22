@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.30.0 (2026-12-22)
+
+### Breaking changes
+
+- The deprecated `Slerp` function has been removed; use `Lerp` instead (`Slerp` -> `Lerp`).
+
 ## v0.29.2 (2026-12-22)
 
 ### Added
