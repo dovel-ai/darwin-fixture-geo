@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.29.2 (2026-12-22)
+
+### Added
+
+- `Lerp`, which replaces `Slerp`.
+
+### Deprecated
+
+- `Slerp` is deprecated in favor of `Lerp` and will be removed in the next minor release.
+
 ## v0.29.1 (2026-12-21)
 
 ### Fixed

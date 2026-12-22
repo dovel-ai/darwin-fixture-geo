@@ -1,12 +1,13 @@
 {
-  "version": "0.29.1",
-  "step": 57,
+  "version": "0.29.2",
+  "step": 58,
   "fixes": 15,
   "functions": [
     {
       "kind": "midpoint",
       "name": "Slerp",
-      "arity": 3
+      "arity": 3,
+      "deprecatedFor": "Lerp"
     },
     {
       "kind": "bearing",
@@ -23,6 +24,11 @@
     {
       "kind": "format",
       "name": "Format"
+    },
+    {
+      "kind": "midpoint",
+      "name": "Lerp",
+      "arity": 3
     }
   ]
 }
