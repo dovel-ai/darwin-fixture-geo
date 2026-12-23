@@ -2,8 +2,8 @@
 
 package geo
 
-// Bearing returns the initial bearing from a to b in degrees.
-func Bearing(a, b Point) float64 { return initialBearing(a, b) }
+// InitialBearing returns the initial bearing from a to b in degrees.
+func InitialBearing(a, b Point) float64 { return initialBearing(a, b) }
 
 // HaversineDistance returns the great-circle distance between a and b in kilometres.
 func HaversineDistance(a, b Point) float64 { return haversine(a, b) }

@@ -1,11 +1,11 @@
 {
-  "version": "0.30.0",
-  "step": 59,
+  "version": "0.31.0",
+  "step": 60,
   "fixes": 15,
   "functions": [
     {
       "kind": "bearing",
-      "name": "Bearing"
+      "name": "InitialBearing"
     },
     {
       "kind": "distance",

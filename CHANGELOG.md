@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.31.0 (2026-12-23)
+
+### Breaking changes
+
+- `Bearing` has been renamed to `InitialBearing` (`Bearing` -> `InitialBearing`); its behavior is unchanged.
+
 ## v0.30.0 (2026-12-22)
 
 ### Breaking changes

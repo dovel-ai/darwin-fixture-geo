@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestBearing(t *testing.T) {
-	if b := Bearing(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
-		t.Fatalf("Bearing: %v", b)
+func TestInitialBearing(t *testing.T) {
+	if b := InitialBearing(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}); b < 89.9 || b > 90.1 {
+		t.Fatalf("InitialBearing: %v", b)
 	}
 }
 
