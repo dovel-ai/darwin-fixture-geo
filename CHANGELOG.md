@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.31.1 (2026-12-23)
+
+### Fixed
+
+- Latitudes outside [-90, 90] are clamped before any calculation.
+
 ## v0.31.0 (2026-12-23)
 
 ### Breaking changes
