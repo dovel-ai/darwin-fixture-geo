@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.32.0 (2026-12-24)
+
+### Breaking changes
+
+- The deprecated `InitialBearing` function has been removed; use `Heading` instead (`InitialBearing` -> `Heading`).
+
 ## v0.31.2 (2026-12-24)
 
 ### Added

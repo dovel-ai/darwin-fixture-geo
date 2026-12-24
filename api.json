@@ -1,13 +1,8 @@
 {
-  "version": "0.31.2",
-  "step": 62,
+  "version": "0.32.0",
+  "step": 63,
   "fixes": 16,
   "functions": [
-    {
-      "kind": "bearing",
-      "name": "InitialBearing",
-      "deprecatedFor": "Heading"
-    },
     {
       "kind": "distance",
       "name": "HaversineDistance"
