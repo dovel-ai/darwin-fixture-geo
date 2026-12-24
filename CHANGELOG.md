@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.31.2 (2026-12-24)
+
+### Added
+
+- `Heading`, which replaces `InitialBearing`.
+
+### Deprecated
+
+- `InitialBearing` is deprecated in favor of `Heading` and will be removed in the next minor release.
+
 ## v0.31.1 (2026-12-23)
 
 ### Fixed

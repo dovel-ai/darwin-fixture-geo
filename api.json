@@ -1,11 +1,12 @@
 {
-  "version": "0.31.1",
-  "step": 61,
+  "version": "0.31.2",
+  "step": 62,
   "fixes": 16,
   "functions": [
     {
       "kind": "bearing",
-      "name": "InitialBearing"
+      "name": "InitialBearing",
+      "deprecatedFor": "Heading"
     },
     {
       "kind": "distance",
@@ -23,6 +24,10 @@
       "kind": "midpoint",
       "name": "Lerp",
       "arity": 3
+    },
+    {
+      "kind": "bearing",
+      "name": "Heading"
     }
   ]
 }
