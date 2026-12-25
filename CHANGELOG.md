@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.33.0 (2026-12-25)
+
+### Breaking changes
+
+- `HaversineDistance` has been renamed to `GreatCircleDistance` (`HaversineDistance` -> `GreatCircleDistance`); its behavior is unchanged.
+
 ## v0.32.0 (2026-12-24)
 
 ### Breaking changes
