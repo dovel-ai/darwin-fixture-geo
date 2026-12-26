@@ -1,11 +1,12 @@
 {
-  "version": "0.33.1",
-  "step": 65,
+  "version": "0.33.2",
+  "step": 66,
   "fixes": 17,
   "functions": [
     {
       "kind": "distance",
-      "name": "GreatCircleDistance"
+      "name": "GreatCircleDistance",
+      "deprecatedFor": "DistanceKm"
     },
     {
       "kind": "parse",
@@ -23,6 +24,10 @@
     {
       "kind": "bearing",
       "name": "Heading"
+    },
+    {
+      "kind": "distance",
+      "name": "DistanceKm"
     }
   ]
 }
