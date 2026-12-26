@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.34.0 (2026-12-26)
+
+### Breaking changes
+
+- The deprecated `GreatCircleDistance` function has been removed; use `DistanceKm` instead (`GreatCircleDistance` -> `DistanceKm`).
+
 ## v0.33.2 (2026-12-26)
 
 ### Added

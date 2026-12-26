@@ -2,11 +2,6 @@
 
 package geo
 
-// GreatCircleDistance returns the great-circle distance between a and b in kilometres.
-//
-// Deprecated: use DistanceKm.
-func GreatCircleDistance(a, b Point) float64 { return haversine(a, b) }
-
 // ParsePoint reads a point written as "lat,lon".
 func ParsePoint(s string) (Point, error) { return parsePoint(s) }
 

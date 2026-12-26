@@ -1,13 +1,8 @@
 {
-  "version": "0.33.2",
-  "step": 66,
+  "version": "0.34.0",
+  "step": 67,
   "fixes": 17,
   "functions": [
-    {
-      "kind": "distance",
-      "name": "GreatCircleDistance",
-      "deprecatedFor": "DistanceKm"
-    },
     {
       "kind": "parse",
       "name": "ParsePoint"
