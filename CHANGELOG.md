@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.35.1 (2026-12-27)
+
+### Fixed
+
+- Parsing accepts surrounding whitespace.
+
 ## v0.35.0 (2026-12-27)
 
 ### Breaking changes
