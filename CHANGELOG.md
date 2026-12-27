@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.35.0 (2026-12-27)
+
+### Breaking changes
+
+- `ParsePoint` has been renamed to `Parse` (`ParsePoint` -> `Parse`); its behavior is unchanged.
+
 ## v0.34.0 (2026-12-26)
 
 ### Breaking changes

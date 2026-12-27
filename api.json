@@ -1,11 +1,11 @@
 {
-  "version": "0.34.0",
-  "step": 67,
+  "version": "0.35.0",
+  "step": 68,
   "fixes": 17,
   "functions": [
     {
       "kind": "parse",
-      "name": "ParsePoint"
+      "name": "Parse"
     },
     {
       "kind": "format",

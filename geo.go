@@ -2,8 +2,8 @@
 
 package geo
 
-// ParsePoint reads a point written as "lat,lon".
-func ParsePoint(s string) (Point, error) { return parsePoint(s) }
+// Parse reads a point written as "lat,lon".
+func Parse(s string) (Point, error) { return parsePoint(s) }
 
 // Format formats p as "lat,lon" with five decimals.
 func Format(p Point) string { return formatPoint(p) }
