@@ -1,13 +1,8 @@
 {
-  "version": "0.35.2",
-  "step": 70,
+  "version": "0.36.0",
+  "step": 71,
   "fixes": 18,
   "functions": [
-    {
-      "kind": "parse",
-      "name": "Parse",
-      "deprecatedFor": "PointFromString"
-    },
     {
       "kind": "format",
       "name": "Format"

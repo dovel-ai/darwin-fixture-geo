@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.36.0 (2026-12-28)
+
+### Breaking changes
+
+- The deprecated `Parse` function has been removed; use `PointFromString` instead (`Parse` -> `PointFromString`).
+
 ## v0.35.2 (2026-12-28)
 
 ### Added
