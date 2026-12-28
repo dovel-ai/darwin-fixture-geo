@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.35.2 (2026-12-28)
+
+### Added
+
+- `PointFromString`, which replaces `Parse`.
+
+### Deprecated
+
+- `Parse` is deprecated in favor of `PointFromString` and will be removed in the next minor release.
+
 ## v0.35.1 (2026-12-27)
 
 ### Fixed

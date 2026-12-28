@@ -4,7 +4,7 @@ package geo
 
 import "testing"
 
-func TestParse(t *testing.T) {
+func TestParseDeprecated(t *testing.T) {
 	if p, err := Parse(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
 		t.Fatalf("Parse: %v %v", p, err)
 	}
@@ -31,5 +31,11 @@ func TestHeading(t *testing.T) {
 func TestDistanceKm(t *testing.T) {
 	if d := DistanceKm(Point{Lat: 52.52, Lon: 13.405}, Point{Lat: 48.8566, Lon: 2.3522}); d < 870 || d > 885 {
 		t.Fatalf("DistanceKm: %v", d)
+	}
+}
+
+func TestPointFromString(t *testing.T) {
+	if p, err := PointFromString(" 1.5,-2.25 "); err != nil || p.Lat != 1.5 || p.Lon != -2.25 {
+		t.Fatalf("PointFromString: %v %v", p, err)
 	}
 }
