@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.37.0 (2026-12-29)
+
+### Breaking changes
+
+- `Format` has been renamed to `PointString` (`Format` -> `PointString`); its behavior is unchanged.
+
 ## v0.36.0 (2026-12-28)
 
 ### Breaking changes

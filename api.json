@@ -1,11 +1,11 @@
 {
-  "version": "0.36.0",
-  "step": 71,
+  "version": "0.37.0",
+  "step": 72,
   "fixes": 18,
   "functions": [
     {
       "kind": "format",
-      "name": "Format"
+      "name": "PointString"
     },
     {
       "kind": "midpoint",
