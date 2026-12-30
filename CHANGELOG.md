@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.37.2 (2026-12-30)
+
+### Added
+
+- `Render`, which replaces `PointString`.
+
+### Deprecated
+
+- `PointString` is deprecated in favor of `Render` and will be removed in the next minor release.
+
 ## v0.37.1 (2026-12-29)
 
 ### Fixed

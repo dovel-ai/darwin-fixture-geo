@@ -1,11 +1,12 @@
 {
-  "version": "0.37.1",
-  "step": 73,
+  "version": "0.37.2",
+  "step": 74,
   "fixes": 19,
   "functions": [
     {
       "kind": "format",
-      "name": "PointString"
+      "name": "PointString",
+      "deprecatedFor": "Render"
     },
     {
       "kind": "midpoint",
@@ -23,6 +24,10 @@
     {
       "kind": "parse",
       "name": "PointFromString"
+    },
+    {
+      "kind": "format",
+      "name": "Render"
     }
   ]
 }

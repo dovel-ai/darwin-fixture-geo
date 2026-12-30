@@ -3,6 +3,8 @@
 package geo
 
 // PointString formats p as "lat,lon" with five decimals.
+//
+// Deprecated: use Render.
 func PointString(p Point) string { return formatPoint(p) }
 
 // Lerp returns the point on the great circle from a to b at the given fraction (0.5: halfway).
@@ -16,3 +18,6 @@ func DistanceKm(a, b Point) float64 { return haversine(a, b) }
 
 // PointFromString reads a point written as "lat,lon".
 func PointFromString(s string) (Point, error) { return parsePoint(s) }
+
+// Render formats p as "lat,lon" with five decimals.
+func Render(p Point) string { return formatPoint(p) }
