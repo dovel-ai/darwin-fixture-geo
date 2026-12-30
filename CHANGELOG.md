@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.38.0 (2026-12-30)
+
+### Breaking changes
+
+- The deprecated `PointString` function has been removed; use `Render` instead (`PointString` -> `Render`).
+
 ## v0.37.2 (2026-12-30)
 
 ### Added

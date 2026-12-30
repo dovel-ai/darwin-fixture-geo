@@ -1,13 +1,8 @@
 {
-  "version": "0.37.2",
-  "step": 74,
+  "version": "0.38.0",
+  "step": 75,
   "fixes": 19,
   "functions": [
-    {
-      "kind": "format",
-      "name": "PointString",
-      "deprecatedFor": "Render"
-    },
     {
       "kind": "midpoint",
       "name": "Lerp",
