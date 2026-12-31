@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.39.1 (2026-12-31)
+
+### Fixed
+
+- Distances between identical points are exactly 0.
+
 ## v0.39.0 (2026-12-31)
 
 ### Breaking changes

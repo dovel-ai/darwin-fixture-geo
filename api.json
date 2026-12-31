@@ -1,7 +1,7 @@
 {
-  "version": "0.39.0",
-  "step": 76,
-  "fixes": 19,
+  "version": "0.39.1",
+  "step": 77,
+  "fixes": 20,
   "functions": [
     {
       "kind": "midpoint",
