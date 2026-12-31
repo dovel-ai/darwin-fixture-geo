@@ -4,9 +4,9 @@ package geo
 
 import "testing"
 
-func TestLerp(t *testing.T) {
-	if m := Lerp(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
-		t.Fatalf("Lerp: %v", m)
+func TestBlend(t *testing.T) {
+	if m := Blend(Point{Lat: 0, Lon: 0}, Point{Lat: 0, Lon: 10}, 0.5); m.Lon < 4.99 || m.Lon > 5.01 {
+		t.Fatalf("Blend: %v", m)
 	}
 }
 
