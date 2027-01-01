@@ -1,12 +1,13 @@
 {
-  "version": "0.39.1",
-  "step": 77,
+  "version": "0.39.2",
+  "step": 78,
   "fixes": 20,
   "functions": [
     {
       "kind": "midpoint",
       "name": "Blend",
-      "arity": 3
+      "arity": 3,
+      "deprecatedFor": "Interpolate"
     },
     {
       "kind": "bearing",
@@ -23,6 +24,11 @@
     {
       "kind": "format",
       "name": "Render"
+    },
+    {
+      "kind": "midpoint",
+      "name": "Interpolate",
+      "arity": 3
     }
   ]
 }
