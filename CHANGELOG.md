@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.40.0 (2027-01-01)
+
+### Breaking changes
+
+- The deprecated `Blend` function has been removed; use `Interpolate` instead (`Blend` -> `Interpolate`).
+
 ## v0.39.2 (2027-01-01)
 
 ### Added

@@ -1,14 +1,8 @@
 {
-  "version": "0.39.2",
-  "step": 78,
+  "version": "0.40.0",
+  "step": 79,
   "fixes": 20,
   "functions": [
-    {
-      "kind": "midpoint",
-      "name": "Blend",
-      "arity": 3,
-      "deprecatedFor": "Interpolate"
-    },
     {
       "kind": "bearing",
       "name": "Heading"
