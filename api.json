@@ -1,11 +1,11 @@
 {
-  "version": "0.40.0",
-  "step": 79,
+  "version": "0.41.0",
+  "step": 80,
   "fixes": 20,
   "functions": [
     {
       "kind": "bearing",
-      "name": "Heading"
+      "name": "Course"
     },
     {
       "kind": "distance",

@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.41.0 (2027-01-02)
+
+### Breaking changes
+
+- `Heading` has been renamed to `Course` (`Heading` -> `Course`); its behavior is unchanged.
+
 ## v0.40.0 (2027-01-01)
 
 ### Breaking changes
